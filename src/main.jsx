@@ -1,0 +1,10 @@
+import { createRoot } from 'react-dom/client'
+import '@radix-ui/colors/slate.css'
+import '@radix-ui/colors/slate-dark.css'
+import '@radix-ui/colors/violet.css'
+import '@radix-ui/colors/violet-dark.css'
+import '@radix-ui/colors/cyan.css'
+import '@radix-ui/colors/cyan-dark.css'
+import App from './App.jsx'
+import './index.css'
+createRoot(document.getElementById('root')).render(<App />)
